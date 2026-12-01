@@ -27,7 +27,7 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 #### Square Waveform
 1. Send low value (00) to the DAC.  
 2. Introduce suitable delay.  
-3. Send high value to DAC.  
+3. Send high value to DAC.
 4. Introduce delay.  
 5. Repeat the above procedure.  
 
@@ -82,25 +82,18 @@ To write an assembly language program in 8086 to generate Sawtooth and Square wa
 
 | Waveform  | Amplitude | Time period | 
 |-----------|-----------|-------------|
-| Sawtooth  |           |             | 
-| Square    |           |             |
+| Sawtooth  |   7.68v   |   1.526ms   | 
+| Square    |   9.40v   |   6.051ms   |
 ---
 
 ## Model Graph
-
-*(Insert graph/diagram here if available)*
-
-
+<img width="676" height="583" alt="image" src="https://github.com/user-attachments/assets/fe1329e1-0df9-4c1c-b82e-ce743f4ee613" />
+<img width="728" height="618" alt="image" src="https://github.com/user-attachments/assets/89b74439-ec65-4383-81d9-af57c59e67b2" />
 
 ## OUTPUT IMAGE OF DAC(SAWTOOTH WAVE FROM DSO AND SQUARE WAVE FROM DSO)
-
-
-
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/b5f3465b-56fe-42c9-a894-6833c3bec762" />
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/ccefc350-618a-4ab7-8971-450395be875b" />
 
 ## Result
 
 Thus, the **DAC was interfaced with 8086** and different **waveforms** were successfully generated.
-
-
-
-
